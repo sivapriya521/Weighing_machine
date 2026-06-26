@@ -1,0 +1,40 @@
+Weighing Machine Using Load Cell
+
+Project Overview
+This project implements a digital weighing machine using a 3 kg load cell, HX711 ADC module, and ATmega328P microcontroller. The system measures applied weight, processes the sensor data, and displays the weight on an LCD screen.
+
+Components Used
+1. ATmega328P Microcontroller
+2. HX711 Load Cell Amplifier and ADC Module
+3. 3 kg Load Cell
+4. LCD Display
+5. Custom PCB
+6. Battery Holder
+7. Plywood Platform Structure
+
+Working Principle
+1. Weight is applied on the top plywood platform.
+2. The load cell deforms slightly and generates a small analog signal.
+3. HX711 amplifies the signal and converts it into digital data.
+4. ATmega328P reads the digital data from HX711.
+5. The microcontroller calculates the weight using a calibration factor.
+6. The measured weight is displayed on the LCD.
+
+Project Features
+- Real-time weight measurement
+- High-resolution 24-bit ADC using HX711
+- Portable battery-powered operation
+- Custom PCB implementation
+- Compact and low-cost design
+
+Tools Used
+
+- Arduino IDE
+- Altium Designer
+- Wokwi Simulator
+
+Folder Structure
+/src                           -> Source code
+/docs                          -> Project documentation
+/pcb                           -> PCB design files
+/simulation and project image  -> Simulation  and Project images
